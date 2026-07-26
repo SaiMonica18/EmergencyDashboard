@@ -1,7 +1,5 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
 
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
-
 import {
     getFirestore,
     collection,
@@ -23,19 +21,13 @@ const firebaseConfig = {
     measurementId: "G-GM1287SRSR"
 };
 
-
 // Initialize Firebase
-
 const app = initializeApp(firebaseConfig);
 
-
 // Connect to Firestore
-
 const db = getFirestore(app);
 
-
 // Export Firebase functions
-
 export {
     db,
     collection,
@@ -45,9 +37,4 @@ export {
     query,
     orderBy,
     limit
-};
-    collection,
-    addDoc,
-    serverTimestamp,
-    onSnapshot
 };
