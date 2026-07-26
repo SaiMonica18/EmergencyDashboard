@@ -1,11 +1,16 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
 
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
+
 import {
     getFirestore,
     collection,
     addDoc,
     serverTimestamp,
-    onSnapshot
+    onSnapshot,
+    query,
+    orderBy,
+    limit
 } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -33,6 +38,14 @@ const db = getFirestore(app);
 
 export {
     db,
+    collection,
+    addDoc,
+    serverTimestamp,
+    onSnapshot,
+    query,
+    orderBy,
+    limit
+};
     collection,
     addDoc,
     serverTimestamp,
