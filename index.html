@@ -14,22 +14,17 @@
 
 </head>
 
-
 <body>
 
-
 <div class="dashboard-container">
-
 
     <h1>
         🚨 SOS Emergency Dashboard
     </h1>
 
-
     <p>
         Latest 3 Emergency Alerts
     </p>
-
 
     <div id="alertsContainer">
 
@@ -39,13 +34,10 @@
 
     </div>
 
-
 </div>
 
 
-
 <script type="module">
-
 
 import {
 
@@ -61,10 +53,8 @@ import {
 from "./firebase.js";
 
 
-
 const alertsContainer =
 document.getElementById("alertsContainer");
-
 
 
 /* Get only latest 3 alerts */
@@ -80,7 +70,6 @@ const sosCollection = query(
 );
 
 
-
 /* Listen for new alerts in real time */
 
 onSnapshot(
@@ -88,7 +77,6 @@ onSnapshot(
     sosCollection,
 
     (snapshot) => {
-
 
         alertsContainer.innerHTML = "";
 
@@ -103,11 +91,9 @@ onSnapshot(
         }
 
 
-
         snapshot.forEach(
 
             (doc) => {
-
 
                 const data = doc.data();
 
@@ -174,17 +160,14 @@ onSnapshot(
                     alertCard
                 );
 
-
             }
 
         );
-
 
     },
 
 
     (error) => {
-
 
         console.error(
             "Error loading alerts:",
@@ -195,14 +178,11 @@ onSnapshot(
         alertsContainer.innerHTML =
             "<p>Error loading emergency alerts.</p>";
 
-
     }
 
 );
 
-
 </script>
-
 
 </body>
 
